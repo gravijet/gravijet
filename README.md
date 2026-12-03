@@ -23,8 +23,5 @@
 <a href="https://github.com/gravijet/SSHConsole"><img src="assets/sshconsole.svg" width="100%" alt="SSHConsole: A real SSH terminal in the browser, over HTTPS, for networks that block port 22."></a>
 <p align="center"><a href="https://github.com/gravijet/SSHConsole"><b>Open on GitHub</b></a></p>
 
-<a href="https://github.com/gravijet/MinecraftAFKClient"><img src="assets/minecraftafkclient.svg" width="100%" alt="MinecraftAFKClient: Minecraft client without the game. Microsoft login, chat, anti-AFK, server transfers and auto-respawn."></a>
-<p align="center"><a href="https://github.com/gravijet/MinecraftAFKClient/releases/latest"><b>Download</b></a> · <a href="https://github.com/gravijet/MinecraftAFKClient">Source</a></p>
-
 <a href="https://github.com/gravijetnet/Fastbuilder"><img src="assets/fastbuilder.svg" width="100%" alt="Fastbuilder: Bridging minigame with custom maps, replays, a live scoreboard and leaderboards."></a>
 <p align="center"><a href="https://github.com/gravijetnet/Fastbuilder/releases/latest"><b>Download</b></a> · <a href="https://github.com/gravijetnet/Fastbuilder">Source</a></p>
